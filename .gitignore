@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.tmp
+state/data/live/refresh_*/
+state/data/live/snapshots/
+# Compact state is committed only in the intended PRIVATE repository.
